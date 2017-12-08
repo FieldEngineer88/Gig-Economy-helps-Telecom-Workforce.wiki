@@ -1,1 +1,3 @@
-We created the FE Platform to streamline engagement between field engineers and businesses looking for them.
+However, if they use a contractor, they can help to cut down the overhead cost. However, posting ads and then trying to go through the applications can be a major challenge. It will take too much time, and there is no assurance that they will get the best. The result is that major telecom companies have been forced to turn to the on-demand economy. This is where they go to platforms such as www.fieldengineer.com. They are able to access verified experts without wasting time trying to shuffle through thousands of applications.
+
+More Details: [Gig Economy Telecom Workforce](https://www.fieldengineer.com/blogs/gig-economy-helps-telecom-workforce-discover-high-paying-field-engineer-jobs/)
